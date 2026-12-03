@@ -7,40 +7,37 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Yesteryear&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Banner: replace images/banner.jpg with your own image -->
-  <header class="banner">
-    <img src="images/banner.jpg" alt="Colored pencil drawing by Maria Bossert">
-    <h1 class="banner-title">Maria Bossert</h1>
-  </header>
-
-  <div class="layout">
-
-    <!-- Sidebar: # links scroll this page, other links open new pages -->
-    <aside class="sidebar">
-      <!-- Profile: to use a real photo, replace the <svg> with <img src="images/maria.jpg" alt="Maria Bossert"> -->
-      <div class="profile">
-        <div class="avatar">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4.2"/><path d="M3.5 22c0-5 3.8-8 8.5-8s8.5 3 8.5 8z"/></svg>
-        </div>
-        <p class="profile-name">Maria Bossert</p>
-      </div>
-      <nav aria-label="Main">
-        <a href="#about">About</a>
-        <a href="#research">Research portfolio</a>
-        <a href="#education">Education &amp; experience</a>
-        <a href="#awards">Awards, honors &amp; fellowships</a>
-        <a href="#mentorship">Mentorship &amp; teaching</a>
-        <a href="#links">Contact &amp; links</a>
-        <span class="group">Studio</span>
+  <header class="nav">
+    <a class="brand" href="index.html">Maria Bossert</a>
+    <nav class="nav-scroll" aria-label="Main">
+      <div class="nav-pages">
         <a href="art.html">Paintings &amp; drawings</a>
         <a href="photography.html">Photography</a>
-      </nav>
-    </aside>
+      </div>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <div class="nav-sections">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education &amp; experience</a>
+        <a href="#awards">Awards</a>
+        <a href="#mentorship">Teaching</a>
+        <a href="#links">Contact</a>
+      </div>
+    </nav>
+  </header>
 
+  <div class="hero">
+    <img src="images/banner.jpg" alt="Colored pencil drawing by Maria Bossert">
+    <div class="hero-text">
+      <h1 class="hero-title">Maria Bossert</h1>
+      <p class="hero-sub">Artist &middot; Educator &middot; Researcher</p>
+    </div>
+  </div>
     <main class="content">
 
       <section id="about">
@@ -112,7 +109,6 @@
       </section>
 
     </main>
-  </div>
 
   <script src="script.js"></script>
 </body>

@@ -1,5 +1,5 @@
 // Highlights the sidebar link for the section currently on screen.
-const links = document.querySelectorAll('.sidebar a[href^="#"]');
+const links = document.querySelectorAll('.nav-sections a[href^="#"]');
 const sections = [...links].map(l => document.querySelector(l.getAttribute('href')));
 
 const observer = new IntersectionObserver(entries => {
